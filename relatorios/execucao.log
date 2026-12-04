@@ -1,4 +1,4 @@
-# Execução 2026-12-03 04:07 UTC, commit 89d93b9
+# Execução 2026-12-04 03:18 UTC, commit b5f3ae7
 COTAHIST_A2016.ZIP (cache, 16 MB): 107929 linhas à vista
 COTAHIST_A2017.ZIP (cache, 17 MB): 112311 linhas à vista
 COTAHIST_A2018.ZIP (cache, 19 MB): 123929 linhas à vista
@@ -9,10 +9,10 @@ COTAHIST_A2022.ZIP (cache, 59 MB): 281782 linhas à vista
 COTAHIST_A2023.ZIP (cache, 70 MB): 193941 linhas à vista
 COTAHIST_A2024.ZIP (cache, 79 MB): 202073 linhas à vista
 COTAHIST_A2025.ZIP (cache, 89 MB): 208073 linhas à vista
-COTAHIST_A2026.ZIP (baixado, 107 MB): 196989 linhas à vista
-dados_oficiais/cotahist_vista.csv.gz: 2020725 linhas, 2885 tickers, 2712 pregões, de 2016-01-04 a 2026-12-02
-{"coletado_em": "2026-12-03T04:09:58+00:00", "selic_meta": 13.75, "cdi": 13.65, "ipca_12m": 4.63, "ntnb": 7.32}
-COTAHIST: 563 de 617 ações com negócios, pregões até 2026-12-02
+COTAHIST_A2026.ZIP (baixado, 100 MB): 197853 linhas à vista
+dados_oficiais/cotahist_vista.csv.gz: 2021589 linhas, 2885 tickers, 2713 pregões, de 2016-01-04 a 2026-12-03
+{"coletado_em": "2026-12-04T03:21:49+00:00", "selic_meta": 13.75, "cdi": 13.65, "ipca_12m": 4.63, "ntnb": 7.23}
+COTAHIST: 563 de 617 ações com negócios, pregões até 2026-12-03
 base.json: 378 ações com preço da B3, 239 sem negócios no último mês, 183 desdobramentos/grupamentos corrigidos
 dist/index.html e dist/base.json prontos
 dist_cdv/index.html e dist_cdv/base.json prontos
@@ -26,7 +26,7 @@ mensal 2026
 trimestral 2024
 trimestral 2025
 trimestral 2026
-fundamentus tabela: 576
+fundamentus tabela: 579
 detalhes 0/247
 detalhes 20/247
 detalhes 40/247
@@ -41,12 +41,12 @@ detalhes 200/247
 detalhes 220/247
 detalhes 240/247
 detalhes: 247
-b3_fii.json: 1020 fundos, pregões até 2026-12-02
+b3_fii.json: 1020 fundos, pregões até 2026-12-03
 lendo CVM mensal...
 lendo CVM trimestral...
 aviso: CNPJ já usado por outro ticker FIIP11 08.696.175/0001-97
 aviso: CNPJ já usado por outro ticker FIXX11 17.329.029/0001-14
 aviso: CNPJ já usado por outro ticker PCIP11 28.729.197/0001-13
 aviso: CNPJ já usado por outro ticker VVMR11 30.871.698/0001-81
-fundos: 576; sem informe CVM: 91
-dist_fii/index.html: 1228 KB
+fundos: 579; sem informe CVM: 92
+dist_fii/index.html: 1230 KB
