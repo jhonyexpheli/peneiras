@@ -1,9 +1,21 @@
 {
-  "coletado_em": "2026-12-12T16:03:37+00:00",
+  "coletado_em": "2026-12-15T20:52:47+00:00",
+  "selic_meta": {
+    "valor": 13.75,
+    "data": "2026-12-15",
+    "fonte": "Banco Central, SGS série 432"
+  },
+  "cdi": {
+    "valor": 13.65,
+    "data": "2026-12-14",
+    "fonte": "Banco Central, SGS série 4389"
+  },
+  "ipca_12m": {
+    "valor": 4.82,
+    "data": "2026-11-01",
+    "fonte": "Banco Central, SGS série 13522"
+  },
   "erros": {
-    "selic_meta": "502 Server Error: Bad Gateway for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=14/08/2026&dataFinal=12/12/2026",
-    "cdi": "503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=14/08/2026&dataFinal=12/12/2026",
-    "ipca_12m": "503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=14/08/2026&dataFinal=12/12/2026",
     "ntnb": "HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/do"
   }
 }

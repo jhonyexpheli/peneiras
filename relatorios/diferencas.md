@@ -6,9 +6,9 @@ Gerado pelo robô do GitHub Actions a cada execução do coletor. Não é recome
 
 | Indicador | Valor | Data | Fonte |
 |---|---|---|---|
-| Selic meta (% a.a.) | – | – | 502 Server Error: Bad Gateway for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=14/08/2026&dataFinal=12/12/2026 |
-| CDI (% a.a.) | – | – | 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.4389/dados?formato=json&dataInicial=14/08/2026&dataFinal=12/12/2026 |
-| IPCA 12 meses (%) | – | – | 503 Server Error: Service Unavailable for url: https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=14/08/2026&dataFinal=12/12/2026 |
+| Selic meta (% a.a.) | 13,75 | 2026-12-15 | Banco Central, SGS série 432 |
+| CDI (% a.a.) | 13,65 | 2026-12-14 | Banco Central, SGS série 4389 |
+| IPCA 12 meses (%) | 4,82 | 2026-11-01 | Banco Central, SGS série 13522 |
 | NTN-B, juro real (% a.a.) | – | – | HTTPSConnectionPool(host='www.tesourotransparente.gov.br', port=443): Max retries exceeded with url: /ckan/dataset/df56aa42-484a-4a59-8184-7676580c81e3/resource/796d2059-14e9-44e3-80c9-2d9e30b405c1/do |
 
 ## Peneira de Valor (ações)
@@ -21,11 +21,11 @@ Variação relativa entre a base atual e a nova, nos ativos com o campo preenchi
 
 | Campo | Comparados | Diferença mediana | Acima de 5% | Acima de 20% |
 |---|---|---|---|---|
-| Preço (R$) | 579 | 0,0% | 23 | 1 |
-| Liquidez diária (R$) | 375 | 1,7% | 66 | 9 |
-| Volatilidade 1 ano (%) | 396 | 0,1% | 1 | 0 |
-| Maior queda 1 ano (%) | 401 | 0,0% | 8 | 1 |
-| Valor de mercado (R$) | 582 | 0,0% | 23 | 1 |
+| Preço (R$) | 579 | 0,1% | 21 | 0 |
+| Liquidez diária (R$) | 375 | 2,4% | 103 | 23 |
+| Volatilidade 1 ano (%) | 396 | 0,2% | 0 | 0 |
+| Maior queda 1 ano (%) | 401 | 0,0% | 9 | 0 |
+| Valor de mercado (R$) | 582 | 0,1% | 20 | 0 |
 
 ### Qual medida de liquidez da B3 bate com a fonte antiga
 
@@ -33,27 +33,15 @@ Ativos com liquidez antiga acima de R$ 100 mil. Em todas as janelas, pregão sem
 
 | Janela | Ativos | Diferença mediana | Diferença mediana (absoluta) | Acima de 10% |
 |---|---|---|---|---|
-| 2 meses | 248 | 0,0% | 5,6% | 64 |
-| 2 meses so dias com negocio | 248 | 0,0% | 5,6% | 64 |
-| 21 pregoes | 248 | -1,0% | 1,7% | 8 |
-| 42 pregoes | 248 | 22,5% | 23,5% | 195 |
-| 63 pregoes | 248 | 24,3% | 25,6% | 205 |
+| 2 meses | 246 | 0,1% | 6,4% | 81 |
+| 2 meses so dias com negocio | 246 | 0,1% | 6,4% | 81 |
+| 21 pregoes | 246 | -1,6% | 2,4% | 10 |
+| 42 pregoes | 246 | 21,9% | 23,3% | 185 |
+| 63 pregoes | 246 | 26,5% | 27,6% | 205 |
 
 ### O que muda no resultado do método
 
-Ranqueados: 107 antes, 107 depois. Entraram 1, saíram 1, continuaram 106.
-
-**Entraram no ranking**
-
-| Ativo | Antes saía por | Posição agora |
-|---|---|---|
-| DIRR3 | Volatilidade de 48.8% a.a. entre os 20% mais voláteis (corte em 48.4%) | 24º  |
-
-**Saíram do ranking**
-
-| Ativo | Posição antes | Motivo agora |
-|---|---|---|
-| EUCA4 | 7º  | Liquidez média diária R$ 1 mi abaixo de R$ 1 mi |
+Ranqueados: 107 antes, 107 depois. Entraram 0, saíram 0, continuaram 107.
 
 **Top 20**: 19 de 20 continuam.
 
@@ -65,38 +53,38 @@ Ranqueados: 107 antes, 107 depois. Entraram 1, saíram 1, continuaram 106.
 | 4 | MDIA3 | MDIA3 |
 | 5 | BMGB4 | BMGB4 |
 | 6 | VLID3 | VLID3 |
-| 7 | EUCA4 | DEXP3 |
-| 8 | DEXP3 | VIVA3 |
-| 9 | VIVA3 | GMAT3 |
-| 10 | GMAT3 | FESA4 |
-| 11 | FESA4 | JHSF3 |
-| 12 | JHSF3 | ALOS3 |
-| 13 | ALOS3 | BLAU3 |
-| 14 | BLAU3 | GOAU4 |
-| 15 | ABCB4 | ABCB4 |
-| 16 | GOAU4 | VULC3 |
-| 17 | VULC3 | BBDC4 |
-| 18 | BBDC4 | BRBI11 |
-| 19 | BRBI11 | GGBR4 (novo) |
-| 20 | SYNE3 | SYNE3 |
+| 7 | DEXP3 | DEXP3 |
+| 8 | VIVA3 | VIVA3 |
+| 9 | GMAT3 | FESA4 |
+| 10 | FESA4 | GMAT3 |
+| 11 | JHSF3 | ALOS3 |
+| 12 | ALOS3 | JHSF3 |
+| 13 | BLAU3 | BBDC4 |
+| 14 | GOAU4 | GOAU4 |
+| 15 | ABCB4 | BLAU3 |
+| 16 | VULC3 | GGBR4 |
+| 17 | BBDC4 | VULC3 |
+| 18 | BRBI11 | SYNE3 |
+| 19 | GGBR4 | BRBI11 |
+| 20 | SYNE3 | VALE3 (novo) |
 
 ### Maiores diferenças por campo
 
 Para conferir na fonte: o valor antigo, o novo e a variação.
 
-**Preço (R$)**: ESPA3 5,38 → 6,79 (26%); ONCO3 0,44 → 0,38 (-14%); MAPT3 2,51 → 2,85 (14%); BALM4 17,50 → 15,35 (-12%); AGXY3 0,19 → 0,17 (-11%); HAPV3 6,64 → 5,95 (-10%); CVCB3 0,73 → 0,67 (-8%); AZEV4 0,62 → 0,67 (8%)
+**Preço (R$)**: PMAM3 0,13 → 0,11 (-15%); NUTR3 2,92 → 2,49 (-15%); AGXY3 0,17 → 0,15 (-12%); HAPV3 5,95 → 5,42 (-9%); EALT3 9,91 → 10,72 (8%); HAGA4 1,62 → 1,75 (8%); TCSA3 5,95 → 6,39 (7%); BHIA3 0,60 → 0,64 (7%)
 
-**Liquidez diária (R$)**: MAPT3 12 → 82 (589%); PEAB4 170 → 808 (376%); CLSC3 32.889 → 9.676 (-71%); BSLI3 6.393 → 3.127 (-51%); CALI3 2.220 → 1.339 (-40%); BSLI4 3.014 → 1.834 (-39%); LEVE3 31,6 mi → 21,8 mi (-31%); MRSA3B 2.767 → 2.036 (-26%)
+**Liquidez diária (R$)**: PEAB3 633 → 1.269 (100%); USIM6 26 → 0 (-100%); RPAD5 748 → 1.376 (84%); GSHP3 423 → 775 (83%); RPAD3 543 → 107 (-80%); CASN3 262 → 66 (-75%); UCAS3 79.452 → 32.117 (-60%); DOHL4 3.063 → 4.829 (58%)
 
-**Volatilidade 1 ano (%)**: ESPA3 59,8 → 64,3 (7%); BIOM3 71,5 → 69,3 (-3%); BALM4 59,3 → 60,7 (2%); LOGN3 34,8 → 34,1 (-2%); AGXY3 53,1 → 54,0 (2%); FHER3 41,5 → 40,8 (-2%); PRIO3 38,4 → 39,0 (2%); LAND3 42,0 → 41,4 (-1%)
+**Volatilidade 1 ano (%)**: SEER3 53,5 → 51,0 (-5%); ALOS3 30,7 → 29,5 (-4%); MULT3 33,6 → 32,3 (-4%); HYPE3 33,7 → 32,6 (-3%); IGTI11 34,4 → 33,3 (-3%); PGMN3 56,5 → 54,8 (-3%); PNVL3 39,3 → 38,3 (-2%); YDUQ3 51,8 → 50,6 (-2%)
 
-**Maior queda 1 ano (%)**: PEAB4 -15,0 → -20,1 (34%); EALT3 -28,8 → -31,9 (11%); MNDL3 -21,1 → -19,0 (-10%); HYPE3 -27,1 → -24,7 (-9%); SMFT3 -43,2 → -39,5 (-8%); CEAB3 -53,0 → -48,9 (-8%); RECV3 -33,8 → -36,0 (7%); CYRE3 -56,2 → -53,3 (-5%)
+**Maior queda 1 ano (%)**: CALI3 -14,8 → -17,4 (18%); PEAB4 -20,1 → -23,3 (16%); EKTR4 -17,1 → -19,0 (11%); KLBN3 -31,4 → -34,2 (9%); BRAP3 -33,0 → -35,6 (8%); MNPR3 -30,5 → -28,2 (-8%); BRAP4 -38,2 → -41,0 (7%); KLBN4 -32,1 → -34,2 (7%)
 
-**Valor de mercado (R$)**: ESPA3 194,4 mi → 245,4 mi (26%); ONCO3 499,4 mi → 431,3 mi (-14%); MAPT3 2,3 mi → 2,6 mi (14%); BALM4 204,0 mi → 179,0 mi (-12%); AGXY3 3,8 mi → 3,4 mi (-11%); HAPV3 3,34 bi → 2,99 bi (-10%); CVCB3 383,7 mi → 352,1 mi (-8%); AZEV4 69,0 mi → 74,5 mi (8%)
+**Valor de mercado (R$)**: PMAM3 548,3 mi → 463,9 mi (-15%); NUTR3 38,7 mi → 33,0 mi (-15%); AGXY3 3,4 mi → 3,0 mi (-12%); HAPV3 2,99 bi → 2,72 bi (-9%); EALT3 217,7 mi → 235,5 mi (8%); HAGA4 22,2 mi → 23,9 mi (8%); TCSA3 43,8 mi → 47,0 mi (7%); BHIA3 608,3 mi → 648,8 mi (7%)
 
 ## Peneira FIIs
 
-Universo: 580 antes, 657 depois (379 em comum; só na base nova: AAGR11, ABTC11, ACWI11, AGGX11, AGRI11, ALUG11, APXR11, APXU11, ARGE11, AURO11, AUVP11, AZIN11, BBOI11, BBOV11, BBSD11; só na base antiga: AEFI11, AERO11, AFCR11, AFOF11, AGCX11, ALZM11, ALZT11, AQPA11, ARCT11, ASMT11, ASRF11, BARI11, BBFI11, BBPO11, BBVJ11).
+Universo: 657 antes, 658 depois (657 em comum; só na base nova: TSNC11).
 
 ### Campos que vieram da fonte nova
 
@@ -104,12 +92,12 @@ Variação relativa entre a base atual e a nova, nos ativos com o campo preenchi
 
 | Campo | Comparados | Diferença mediana | Acima de 5% | Acima de 20% |
 |---|---|---|---|---|
-| Preço (R$) | 379 | 0,3% | 10 | 0 |
-| Liquidez diária (R$) | 353 | 1,0% | 43 | 12 |
-| Volatilidade 1 ano (%) | 316 | 0,1% | 1 | 0 |
-| Maior queda 1 ano (%) | 343 | 0,0% | 6 | 0 |
-| DY 12 meses (%) | 284 | 9,3% | 186 | 102 |
-| P/VP | 346 | 0,3% | 10 | 0 |
+| Preço (R$) | 657 | 0,4% | 23 | 0 |
+| Liquidez diária (R$) | 615 | 0,8% | 75 | 13 |
+| Volatilidade 1 ano (%) | 531 | 0,1% | 1 | 0 |
+| Maior queda 1 ano (%) | 597 | 0,0% | 24 | 4 |
+| DY 12 meses (%) | 301 | 0,7% | 59 | 23 |
+| P/VP | 374 | 0,4% | 20 | 1 |
 
 ### Qual medida de liquidez da B3 bate com a fonte antiga
 
@@ -117,78 +105,61 @@ Ativos com liquidez antiga acima de R$ 100 mil. Em todas as janelas, pregão sem
 
 | Janela | Ativos | Diferença mediana | Diferença mediana (absoluta) | Acima de 10% |
 |---|---|---|---|---|
-| 2 meses | 195 | -5,6% | 12,1% | 110 |
-| 2 meses so dias com negocio | 195 | -5,4% | 12,2% | 111 |
-| 21 pregoes | 195 | -8,2% | 16,7% | 134 |
-| 42 pregoes | 195 | -0,5% | 1,1% | 5 |
-| 63 pregoes | 195 | -4,6% | 8,7% | 87 |
+| 2 meses | 376 | -3,9% | 12,7% | 219 |
+| 2 meses so dias com negocio | 376 | -3,2% | 12,8% | 220 |
+| 21 pregoes | 376 | -7,7% | 17,4% | 265 |
+| 42 pregoes | 376 | -0,2% | 0,9% | 11 |
+| 63 pregoes | 376 | -6,1% | 9,9% | 184 |
 
 ### O que muda no resultado do método
 
-Ranqueados: 61 antes, 60 depois. Entraram 3, saíram 4, continuaram 57.
+Ranqueados: 60 antes, 60 depois. Entraram 0, saíram 0, continuaram 60.
 
-**Entraram no ranking**
-
-| Ativo | Antes saía por | Posição agora |
-|---|---|---|
-| RBRX11 | Volatilidade de 21.8% a.a., entre os 20% mais voláteis do grupo fof (corte em 21.6%) | 6º (fof) |
-| CYCR11 | não estava na base | 7º (papel) |
-| KCRE11 | Liquidez média diária R$ 0,5 mi abaixo de R$ 0,5 mi | 8º (papel) |
-
-**Saíram do ranking**
-
-| Ativo | Posição antes | Motivo agora |
-|---|---|---|
-| PSEC11 | 1º (fof) | Sem informe mensal de FII na CVM: Fiagro, FI-Infra ou fundo sem cadastro como FII |
-| VGIP11 | 5º (papel) | Volatilidade de 20.6% a.a., entre os 20% mais voláteis do grupo papel (corte em 20.1%) |
-| TVRI11 | 5º (tijolo) | Sem informe mensal de FII na CVM: Fiagro, FI-Infra ou fundo sem cadastro como FII |
-| PMLL11 | 20º (tijolo) | Sem informe mensal de FII na CVM: Fiagro, FI-Infra ou fundo sem cadastro como FII |
-
-**Top 14 fof**: 13 de 14 continuam.
+**Top 14 fof**: 14 de 14 continuam.
 
 | # | Antes | Depois |
 |---|---|---|
-| 1 | PSEC11 | JSAF11 |
-| 2 | JSAF11 | CPTS11 |
-| 3 | CPTS11 | HFOF11 |
-| 4 | BTHF11 | KFOF11 |
-| 5 | HFOF11 | BCIA11 |
-| 6 | BCIA11 | RBRX11 (novo) |
-| 7 | KFOF11 | BTHF11 |
-| 8 | GARE11 | SNEL11 |
-| 9 | SNEL11 | GARE11 |
-| 10 | RINV11 | HGBL11 |
-| 11 | HGBL11 | SEED11 |
-| 12 | RZLC11 | RINV11 |
-| 13 | SEED11 | RZLC11 |
+| 1 | JSAF11 | JSAF11 |
+| 2 | CPTS11 | CPTS11 |
+| 3 | HFOF11 | HFOF11 |
+| 4 | KFOF11 | BCIA11 |
+| 5 | BCIA11 | RBRX11 |
+| 6 | RBRX11 | KFOF11 |
+| 7 | BTHF11 | BTHF11 |
+| 8 | SNEL11 | GARE11 |
+| 9 | GARE11 | SNEL11 |
+| 10 | HGBL11 | HGBL11 |
+| 11 | SEED11 | SEED11 |
+| 12 | RINV11 | RINV11 |
+| 13 | RZLC11 | RZLC11 |
 | 14 | SNME11 | SNME11 |
 
-**Top 20 papel**: 18 de 20 continuam.
+**Top 20 papel**: 19 de 20 continuam.
 
 | # | Antes | Depois |
 |---|---|---|
 | 1 | HABT11 | HABT11 |
-| 2 | RZAK11 | RECR11 |
-| 3 | RECR11 | VRTA11 |
-| 4 | VRTA11 | HSAF11 |
-| 5 | VGIP11 | RZAK11 |
-| 6 | HSAF11 | PORD11 |
-| 7 | RBRY11 | CYCR11 (novo) |
-| 8 | VGIR11 | KCRE11 (novo) |
-| 9 | PORD11 | VGIR11 |
+| 2 | RECR11 | RECR11 |
+| 3 | VRTA11 | VRTA11 |
+| 4 | HSAF11 | HSAF11 |
+| 5 | RZAK11 | RZAK11 |
+| 6 | PORD11 | PORD11 |
+| 7 | CYCR11 | CYCR11 |
+| 8 | KCRE11 | KCRE11 |
+| 9 | VGIR11 | VGIR11 |
 | 10 | BTCI11 | BTCI11 |
-| 11 | CLIN11 | ICRI11 |
-| 12 | XPCI11 | RBRY11 |
-| 13 | ICRI11 | XPCI11 |
-| 14 | HGCR11 | KNIP11 |
-| 15 | KNHY11 | HGCR11 |
-| 16 | KNIP11 | CLIN11 |
-| 17 | HREC11 | KNHY11 |
+| 11 | ICRI11 | RBRY11 |
+| 12 | RBRY11 | ICRI11 |
+| 13 | XPCI11 | XPCI11 |
+| 14 | KNIP11 | HGCR11 |
+| 15 | HGCR11 | CLIN11 |
+| 16 | CLIN11 | KNIP11 |
+| 17 | KNHY11 | KNHY11 |
 | 18 | KNSC11 | KNSC11 |
-| 19 | MCCI11 | KNUQ11 |
-| 20 | KNUQ11 | HREC11 |
+| 19 | KNUQ11 | MCCI11 (novo) |
+| 20 | HREC11 | KNUQ11 |
 
-**Top 20 tijolo**: 18 de 20 continuam.
+**Top 20 tijolo**: 20 de 20 continuam.
 
 | # | Antes | Depois |
 |---|---|---|
@@ -196,36 +167,36 @@ Ranqueados: 61 antes, 60 depois. Entraram 3, saíram 4, continuaram 57.
 | 2 | FAED11 | FAED11 |
 | 3 | GTWR11 | GTWR11 |
 | 4 | JSRE11 | JSRE11 |
-| 5 | TVRI11 | HGRE11 |
-| 6 | HGRE11 | RCRB11 |
-| 7 | RCRB11 | VILG11 |
-| 8 | VILG11 | RBRP11 |
-| 9 | FATN11 | FATN11 |
-| 10 | RBRP11 | AJFI11 |
-| 11 | CPSH11 | CPSH11 |
-| 12 | AJFI11 | KNHF11 |
-| 13 | KNHF11 | HGRU11 |
-| 14 | TJKB11 | BRCO11 |
-| 15 | HGRU11 | LVBI11 |
-| 16 | BRCO11 | HGBS11 |
-| 17 | LVBI11 | TJKB11 |
-| 18 | HGBS11 | XPLG11 |
-| 19 | XPLG11 | HGLG11 (novo) |
-| 20 | PMLL11 | KNRI11 (novo) |
+| 5 | HGRE11 | HGRE11 |
+| 6 | RCRB11 | RCRB11 |
+| 7 | VILG11 | VILG11 |
+| 8 | RBRP11 | FATN11 |
+| 9 | FATN11 | RBRP11 |
+| 10 | AJFI11 | CPSH11 |
+| 11 | CPSH11 | KNHF11 |
+| 12 | KNHF11 | BRCO11 |
+| 13 | HGRU11 | AJFI11 |
+| 14 | BRCO11 | HGRU11 |
+| 15 | LVBI11 | TJKB11 |
+| 16 | HGBS11 | XPLG11 |
+| 17 | TJKB11 | HGBS11 |
+| 18 | XPLG11 | LVBI11 |
+| 19 | HGLG11 | KNRI11 |
+| 20 | KNRI11 | HGLG11 |
 
 ### Maiores diferenças por campo
 
 Para conferir na fonte: o valor antigo, o novo e a variação.
 
-**Preço (R$)**: RRES11 10,00 → 8,50 (-15%); ICDI11 105,00 → 97,00 (-8%); FZDA11 107,90 → 99,80 (-8%); BICE11 375,00 → 350,00 (-7%); CACR11 8,25 → 8,78 (6%); APTO11 5,93 → 6,30 (6%); VGIR11 8,19 → 7,71 (-6%); VOTS11 87,00 → 91,98 (6%)
+**Preço (R$)**: KFEN11 850,00 → 1.000,00 (18%); NEWU11 100,00 → 114,97 (15%); CARE11 6,92 → 6,00 (-13%); VVRI11 7,50 → 6,51 (-13%); PRSV11 28,49 → 25,06 (-12%); PLRI11 5,73 → 5,11 (-11%); BSLT11 64,00 → 70,00 (9%); TRNT11 115,99 → 106,14 (-8%)
 
-**Liquidez diária (R$)**: BTHI11 22.206 → 177.063 (697%); AJFI11 645.754 → 3,1 mi (375%); GSFI11 654.061 → 1,8 mi (169%); TRNT11 18.951 → 28.482 (50%); FPNG11 65 → 97 (50%); BTSI11 8 → 5 (-33%); PQAG11 3.706 → 2.519 (-32%); VXXV11 12,0 mi → 15,6 mi (29%)
+**Liquidez diária (R$)**: CYLD11 20 → 163 (714%); GFDL11 7.079 → 30.658 (333%); HJCT11 66 → 6 (-91%); BTHI11 177.063 → 333.028 (88%); ZAGH11 129.298 → 224.518 (74%); LAFI11 346 → 166 (-52%); OBRA11 99.329 → 51.797 (-48%); XDIV11 259 → 376 (45%)
 
-**Volatilidade 1 ano (%)**: VGIR11 16,1 → 17,1 (7%); SAPI11 17,4 → 18,0 (4%); HPDP11 28,1 → 27,3 (-3%); LAFI11 29,0 → 29,7 (3%); RECT11 18,0 → 18,3 (2%); VVMR11 21,0 → 21,3 (2%); ALZR11 12,3 → 12,5 (2%); APTO11 33,4 → 34,0 (2%)
+**Volatilidade 1 ano (%)**: NEWU11 26,9 → 30,2 (12%); GCDL11 1,9 → 1,8 (-5%); GCRI11 19,1 → 19,9 (4%); NEXG11 27,9 → 27,1 (-3%); GLPF11 5,0 → 5,2 (3%); SMAB11 27,6 → 26,8 (-3%); MCCI11 14,1 → 14,5 (3%); APTO11 34,0 → 34,9 (3%)
 
-**Maior queda 1 ano (%)**: HGRE11 -18,0 → -21,2 (18%); RECR11 -23,2 → -24,9 (7%); PATC11 -21,0 → -22,3 (6%); ITRI11 -26,6 → -28,1 (6%); KNCR11 -6,4 → -6,7 (5%); VGIR11 -21,4 → -22,5 (5%); RBHY11 -37,3 → -39,1 (5%); IBBP11 -37,8 → -39,5 (5%)
+**Maior queda 1 ano (%)**: HYPL11 -5,3 → -9,1 (72%); HCST11 -36,6 → -25,0 (-32%); TRNT11 -20,6 → -26,7 (30%); GCRI11 -17,4 → -22,0 (26%); MCCI11 -11,7 → -13,8 (18%); OLEO11 -15,4 → -17,3 (13%); FAED11 -10,0 → -11,2 (12%); VIGT11 -24,2 → -27,0 (12%)
 
-**DY 12 meses (%)**: BTAL11 2,50 → 34,52 (1.281%); IAAG11 2,10 → 21,17 (908%); OBAL11 8,47 → 41,51 (390%); BTRA11 2,00 → 9,40 (370%); LAFI11 2,69 → 9,83 (266%); HAAA11 1,04 → 3,79 (265%); FTCE11 2,64 → 8,18 (210%); PDBM11 4,93 → 13,30 (170%)
+**DY 12 meses (%)**: CNES11 0,73 → 0,17 (-77%); NMKS11 0,10 → 0,03 (-69%); EDGA11 0,63 → 0,22 (-65%); EXES11 2,27 → 0,97 (-57%); GCRI11 2,76 → 1,29 (-53%); CEOC11 2,35 → 1,15 (-51%); FCFL11 1,53 → 0,76 (-50%); BMLC11 1,45 → 0,73 (-50%)
 
-**P/VP**: ICDI11 1,05 → 0,97 (-8%); FZDA11 1,14 → 1,05 (-8%); BICE11 0,48 → 0,45 (-7%); CACR11 0,09 → 0,10 (6%); APTO11 0,78 → 0,82 (6%); VGIR11 0,86 → 0,81 (-6%); VOTS11 0,99 → 1,05 (6%); LAFI11 0,98 → 1,03 (5%)
+**P/VP**: RBRR11 0,68 → 0,89 (32%); TRNT11 0,68 → 0,55 (-20%); KFEN11 0,90 → 1,06 (18%); NEWU11 1,07 → 1,23 (15%); CARE11 0,20 → 0,17 (-14%); PRSV11 0,32 → 0,28 (-12%); VVCO11 0,81 → 0,90 (12%); PLRI11 0,50 → 0,44 (-11%)
 
