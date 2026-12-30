@@ -1,13 +1,13 @@
 {
-  "coletado_em": "2026-12-29T08:50:18+00:00",
+  "coletado_em": "2026-12-30T08:31:08+00:00",
   "selic_meta": {
     "valor": 13.75,
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "fonte": "Banco Central, SGS série 432"
   },
   "cdi": {
     "valor": 13.65,
-    "data": "2026-12-24",
+    "data": "2026-12-28",
     "fonte": "Banco Central, SGS série 4389"
   },
   "ipca_12m": {
@@ -16,33 +16,33 @@
     "fonte": "Banco Central, SGS série 13522"
   },
   "ntnb": {
-    "valor": 7.25,
-    "data": "2026-12-23",
+    "valor": 7.27,
+    "data": "2026-12-28",
     "regra": "média da taxa real de compra dos Tesouro IPCA+ com mais de 5 anos até o vencimento",
     "titulos": [
       {
         "titulo": "Tesouro IPCA+",
         "vencimento": "2029-05-15",
         "anos": 2.4,
-        "taxa": 6.92
+        "taxa": 6.89
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2030-08-15",
         "anos": 3.6,
-        "taxa": 7.08
+        "taxa": 7.05
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2032-08-15",
         "anos": 5.6,
-        "taxa": 7.33
+        "taxa": 7.3
       },
       {
         "titulo": "Tesouro IPCA+",
         "vencimento": "2032-08-15",
         "anos": 5.6,
-        "taxa": 7.39
+        "taxa": 7.36
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
@@ -54,61 +54,61 @@
         "titulo": "Tesouro IPCA+",
         "vencimento": "2035-05-15",
         "anos": 8.4,
-        "taxa": 7.37
+        "taxa": 7.38
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2037-05-15",
         "anos": 10.4,
-        "taxa": 7.31
+        "taxa": 7.34
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2040-08-15",
         "anos": 13.6,
+        "taxa": 7.26
+      },
+      {
+        "titulo": "Tesouro IPCA+",
+        "vencimento": "2040-08-15",
+        "anos": 13.6,
+        "taxa": 7.26
+      },
+      {
+        "titulo": "Tesouro IPCA+ com Juros Semestrais",
+        "vencimento": "2045-05-15",
+        "anos": 18.4,
         "taxa": 7.23
       },
       {
         "titulo": "Tesouro IPCA+",
-        "vencimento": "2040-08-15",
-        "anos": 13.6,
-        "taxa": 7.22
-      },
-      {
-        "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2045-05-15",
         "anos": 18.4,
-        "taxa": 7.19
-      },
-      {
-        "titulo": "Tesouro IPCA+",
-        "vencimento": "2045-05-15",
-        "anos": 18.4,
-        "taxa": 7.16
+        "taxa": 7.21
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2050-08-15",
         "anos": 23.6,
-        "taxa": 7.19
+        "taxa": 7.23
       },
       {
         "titulo": "Tesouro IPCA+",
         "vencimento": "2050-08-15",
         "anos": 23.6,
-        "taxa": 7.16
+        "taxa": 7.21
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2055-05-15",
         "anos": 28.4,
-        "taxa": 7.15
+        "taxa": 7.2
       },
       {
         "titulo": "Tesouro IPCA+ com Juros Semestrais",
         "vencimento": "2060-08-15",
         "anos": 33.6,
-        "taxa": 7.18
+        "taxa": 7.22
       }
     ],
     "fonte": "Tesouro Transparente, preços e taxas do Tesouro Direto"
