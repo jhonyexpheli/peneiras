@@ -1,4 +1,4 @@
-# Execução 2026-12-30 08:27 UTC, commit bdfb0b3
+# Execução 2026-12-31 08:30 UTC, commit b2e377c
 COTAHIST_A2016.ZIP (cache, 16 MB): 107929 linhas à vista
 COTAHIST_A2017.ZIP (cache, 17 MB): 112311 linhas à vista
 COTAHIST_A2018.ZIP (cache, 19 MB): 123929 linhas à vista
@@ -9,11 +9,11 @@ COTAHIST_A2022.ZIP (cache, 59 MB): 281782 linhas à vista
 COTAHIST_A2023.ZIP (cache, 70 MB): 193941 linhas à vista
 COTAHIST_A2024.ZIP (cache, 79 MB): 202073 linhas à vista
 COTAHIST_A2025.ZIP (cache, 89 MB): 208073 linhas à vista
-COTAHIST_A2026.ZIP (baixado, 114 MB): 211666 linhas à vista
-dados_oficiais/cotahist_vista.csv.gz: 2035402 linhas, 2901 tickers, 2729 pregões, de 2016-01-04 a 2026-12-29
-{"coletado_em": "2026-12-30T08:31:08+00:00", "selic_meta": 13.75, "cdi": 13.65, "ipca_12m": 4.82, "ntnb": 7.27}
-COTAHIST: 563 de 617 ações com negócios, pregões até 2026-12-29
-base.json: 373 ações com preço da B3, 244 sem negócios no último mês, 182 desdobramentos/grupamentos corrigidos
+COTAHIST_A2026.ZIP (baixado, 115 MB): 212529 linhas à vista
+dados_oficiais/cotahist_vista.csv.gz: 2036265 linhas, 2902 tickers, 2730 pregões, de 2016-01-04 a 2026-12-30
+{"coletado_em": "2026-12-31T08:34:09+00:00", "selic_meta": 13.75, "cdi": 13.65, "ipca_12m": 4.82, "ntnb": 7.33}
+COTAHIST: 563 de 617 ações com negócios, pregões até 2026-12-30
+base.json: 371 ações com preço da B3, 246 sem negócios no último mês, 183 desdobramentos/grupamentos corrigidos
 dist/index.html e dist/base.json prontos
 dist_cdv/index.html e dist_cdv/base.json prontos
 mensal 2019
@@ -28,20 +28,20 @@ trimestral 2024
 trimestral 2025
 trimestral 2026
 fundamentus tabela: 582
-detalhes 0/234
-detalhes 20/234
-detalhes 40/234
-detalhes 60/234
-detalhes 80/234
-detalhes 100/234
-detalhes 120/234
-detalhes 140/234
-detalhes 160/234
-detalhes 180/234
-detalhes 200/234
-detalhes 220/234
-detalhes: 234
-b3_fii.json: 1033 fundos, pregões até 2026-12-29
+detalhes 0/232
+detalhes 20/232
+detalhes 40/232
+detalhes 60/232
+detalhes 80/232
+detalhes 100/232
+detalhes 120/232
+detalhes 140/232
+detalhes 160/232
+detalhes 180/232
+detalhes 200/232
+detalhes 220/232
+detalhes: 232
+b3_fii.json: 1033 fundos, pregões até 2026-12-30
 lendo CVM mensal...
 lendo CVM trimestral...
 aviso: CNPJ já usado por outro ticker FIXX11 17.329.029/0001-14
